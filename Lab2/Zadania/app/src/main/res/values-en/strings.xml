@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasks</string>
+    <string name="tytul_listy">My tasks</string>
+    <string name="brak_zadan">No tasks yet - tap + to add one</string>
+    <string name="o_aplikacji">About</string>
+    <string name="dodaj_zadanie">Add task</string>
+    <string name="wstecz">Back</string>
+    <string name="nowe_zadanie">New task</string>
+    <string name="tytul">Title</string>
+    <string name="minimum_znaki">At least 3 characters</string>
+    <string name="opis">Description</string>
+    <string name="priorytet">Priority</string>
+    <string name="zapisz">Save</string>
+    <string name="niski">Low</string>
+    <string name="sredni">Medium</string>
+    <string name="wysoki">High</string>
+    <string name="szczegoly">Details</string>
+    <string name="usun">Delete</string>
+    <string name="brak_opisu">(no description)</string>
+    <string name="oznacz_niezrobione">Mark as incomplete</string>
+    <string name="oznacz_zrobione">Mark as complete</string>
+    <string name="wersja">Version %1$s · Kotlin + Jetpack Compose</string>
+</resources>
