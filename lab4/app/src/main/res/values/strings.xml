@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Zadania</string>
+    <string name="tytul_listy">Moje zadania</string>
+    <string name="brak_zadan">Brak zadań — dodaj pierwsze przyciskiem +</string>
+</resources>
